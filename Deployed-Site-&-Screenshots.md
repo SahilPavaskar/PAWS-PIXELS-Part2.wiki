@@ -38,6 +38,9 @@ Use this page to show evidence that the site is live and working.
 - [X] Special Issue: Reboot — confirmation dialog
 <img width="827" height="217" alt="image" src="https://github.com/user-attachments/assets/9374de96-aafe-4deb-9417-4a89ea428b08" />
 
+- [X] Special Issue: Reboot — site reachable after reboot
+<img width="1695" height="1028" alt="image" src="https://github.com/user-attachments/assets/305215e4-5290-456a-9ee1-d4cb0341410b" />
+
 
 ## Commands used on EC2 (for the screenshots)
 ```bash
