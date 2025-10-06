@@ -29,6 +29,8 @@ Use this page to show evidence that the site is live and working.
 - [X] EC2 Console: Elastic IP allocation & association (34.205.208.149)
 <img width="1586" height="767" alt="image" src="https://github.com/user-attachments/assets/b7b407bb-7a5c-4ad2-97c1-4283488e4d0e" />
 
+- [X] AMI: Create image dialog (filled)
+<img width="1705" height="993" alt="image" src="https://github.com/user-attachments/assets/759259d0-8c98-4785-9084-0bc5588634ca" />
 
 ## Commands used on EC2 (for the screenshots)
 ```bash
