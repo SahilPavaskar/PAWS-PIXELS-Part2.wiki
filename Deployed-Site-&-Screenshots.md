@@ -26,6 +26,9 @@ Use this page to show evidence that the site is live and working.
 - [X] EC2 shell: `curl -I http://localhost` showing `HTTP/1.1 200 OK`
 <img width="1333" height="280" alt="image" src="https://github.com/user-attachments/assets/fb9958be-64d4-44b1-a723-497787e63a17" />
 
+- [X] EC2 Console: Elastic IP allocation & association (34.205.208.149)
+<img width="1586" height="767" alt="image" src="https://github.com/user-attachments/assets/b7b407bb-7a5c-4ad2-97c1-4283488e4d0e" />
+
 
 ## Commands used on EC2 (for the screenshots)
 ```bash
