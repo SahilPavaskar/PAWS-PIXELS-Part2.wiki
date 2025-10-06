@@ -17,8 +17,8 @@ Use this page to show evidence that the site is live and working.
 - [X] EC2 Console: Instance details (Ubuntu 22.04, t2.micro, Elastic IP shown)
 <img width="1709" height="1031" alt="image" src="https://github.com/user-attachments/assets/d2917e4f-68a0-498f-9e01-cfdae414a497" />
 
-- [ ] EC2 Console: **Security Group** inbound rules (HTTP 80 open)
-
+- [X] EC2 Console: **Security Group** inbound rules (HTTP 80 open)
+<img width="1710" height="1033" alt="image" src="https://github.com/user-attachments/assets/8e26f6b0-8c79-490a-844b-5f490dc5be98" />
 
 - [ ] EC2 shell: `docker ps` showing the running container
 
