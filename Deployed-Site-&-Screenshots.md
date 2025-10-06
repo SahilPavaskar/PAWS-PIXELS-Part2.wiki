@@ -35,6 +35,9 @@ Use this page to show evidence that the site is live and working.
 - [X] AMI: Image list showing status (pending/available)
 <img width="1706" height="985" alt="image" src="https://github.com/user-attachments/assets/7fa306a3-354d-4e9d-95bc-789d616d45ad" />
 
+- [X] Special Issue: Reboot — confirmation dialog
+<img width="827" height="217" alt="image" src="https://github.com/user-attachments/assets/9374de96-aafe-4deb-9417-4a89ea428b08" />
+
 
 ## Commands used on EC2 (for the screenshots)
 ```bash
