@@ -6,7 +6,7 @@ Use this page to show evidence that the site is live and working.
 
 ## Required screenshots (check as you add them)
 - [X] Browser: Home page at **http://34.205.208.149**
-- [] Browser: A JS/Bootstrap interaction (e.g., navbar toggle, modal, form)
+- [ ] Browser: A JS/Bootstrap interaction (e.g., navbar toggle, modal, form)
 - [X] Browser: Deep route (e.g., `/signin`) loading correctly
 - [ ] EC2 Console: Instance details (Ubuntu 22.04, t2.micro, Elastic IP shown)
 - [ ] EC2 Console: **Security Group** inbound rules (HTTP 80 open)
