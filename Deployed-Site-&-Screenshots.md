@@ -20,10 +20,11 @@ Use this page to show evidence that the site is live and working.
 - [X] EC2 Console: **Security Group** inbound rules (HTTP 80 open)
 <img width="1710" height="1033" alt="image" src="https://github.com/user-attachments/assets/8e26f6b0-8c79-490a-844b-5f490dc5be98" />
 
-- [ ] EC2 shell: `docker ps` showing the running container
+- [X] EC2 shell: `docker ps` showing the running container
+<img width="1333" height="280" alt="image" src="https://github.com/user-attachments/assets/3348d728-74e9-4d84-9c53-590c6493166c" />
 
-
-- [ ] EC2 shell: `curl -I http://localhost` showing `HTTP/1.1 200 OK`
+- [X] EC2 shell: `curl -I http://localhost` showing `HTTP/1.1 200 OK`
+<img width="1333" height="280" alt="image" src="https://github.com/user-attachments/assets/fb9958be-64d4-44b1-a723-497787e63a17" />
 
 
 ## Commands used on EC2 (for the screenshots)
