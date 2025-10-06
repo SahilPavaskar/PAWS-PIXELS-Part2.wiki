@@ -14,7 +14,9 @@ Use this page to show evidence that the site is live and working.
 - [X] Browser: Deep route (e.g., `/signin`) loading correctly
 <img width="1710" height="1028" alt="image" src="https://github.com/user-attachments/assets/7b2e6bff-8cf2-4843-ac3b-6bc95cdaf82a" />
 
-- [ ] EC2 Console: Instance details (Ubuntu 22.04, t2.micro, Elastic IP shown)
+- [X] EC2 Console: Instance details (Ubuntu 22.04, t2.micro, Elastic IP shown)
+<img width="1709" height="1031" alt="image" src="https://github.com/user-attachments/assets/d2917e4f-68a0-498f-9e01-cfdae414a497" />
+
 - [ ] EC2 Console: **Security Group** inbound rules (HTTP 80 open)
 
 
