@@ -32,6 +32,10 @@ Use this page to show evidence that the site is live and working.
 - [X] AMI: Create image dialog (filled)
 <img width="1705" height="993" alt="image" src="https://github.com/user-attachments/assets/759259d0-8c98-4785-9084-0bc5588634ca" />
 
+- [X] AMI: Image list showing status (pending/available)
+<img width="1706" height="985" alt="image" src="https://github.com/user-attachments/assets/7fa306a3-354d-4e9d-95bc-789d616d45ad" />
+
+
 ## Commands used on EC2 (for the screenshots)
 ```bash
 docker ps
