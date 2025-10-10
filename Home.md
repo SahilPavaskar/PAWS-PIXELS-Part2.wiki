@@ -3,7 +3,7 @@ Welcome to the PAWS-PIXELS-Part2 wiki!
 
 **Live URL:** http://34.205.208.149  
 **Docker Hub:** https://hub.docker.com/r/sahil0708/static-site  
-**Repository:** <add your Part 2 repo URL here>
+**Repository:** https://github.com/SahilPavaskar/PAWS-PIXELS-Part2
 
 This project packages the Part 1 static site into a Docker image (Nginx) and deploys it on an Ubuntu EC2 instance. The container is multi-arch (amd64/arm64) and runs with `--restart unless-stopped`. An **Elastic IP** keeps the public URL stable.
 
