@@ -2,7 +2,7 @@
 
 **Live URL:** http://34.205.208.149
 
-Use this page to show evidence that the site is live and working.
+Below are screenshots of the Application deployed on EC2
 
 ## Required screenshots (check as you add them)
 - [X] Browser: Home page at **http://34.205.208.149**
