@@ -2,7 +2,7 @@
 
 This page documents the two “special issues” and how they’re handled for the Part 2 deployment.
 
-## 1) Stop/Start
+## 1) What happens when an instance stops?
 **What happens**
 - When an EC2 instance is **Stopped** and then **Started**, AWS assigns a **new public IP** (unless an Elastic IP is attached).
 - Running processes stop; after Start, Docker can be relaunched (ours uses `--restart unless-stopped` once Docker is running).
