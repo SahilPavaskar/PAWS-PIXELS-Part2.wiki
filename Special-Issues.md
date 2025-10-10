@@ -14,10 +14,10 @@ This page documents the two “special issues” and how they’re handled for t
 2. Application code and data on EBS root
 3. Installed software
 
-**Step-1:** In the EC2 console, select your instance -> Actions -> Image -> Create image (AMI)
-**Step-2:** AWS takes snapshot of the volumes and stores the AMI metadata in your account this is backed by S3 internally.
-**Step-3:** You can launch another instance using that AMI later or share/copy the AMI to other regions as well.
-**Result:** Your instance is frozen at that point in time.
+- **Step-1:** In the EC2 console, select your instance -> Actions -> Image -> Create image (AMI)
+- **Step-2:** AWS takes snapshot of the volumes and stores the AMI metadata in your account this is backed by S3 internally.
+- **Step-3:** You can launch another instance using that AMI later or share/copy the AMI to other regions as well.
+- **Result:** Your instance is frozen at that point in time.
 
 **Cost Involved**
 Creating and storing an AMI costs you for the follwing:
