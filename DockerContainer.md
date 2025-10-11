@@ -26,17 +26,23 @@ EXPOSE 80
 ```nginx
 events {}
 http {
+  include       /etc/nginx/mime.types;
+  default_type  application/octet-stream;
+
   server {
     listen 80;
+    server_name _;
+
     root /usr/share/nginx/html;
     index index.html;
 
-    # Serve real files if they exist; otherwise fall back to index.html
+    # SPA routing: serve index.html for unknown client-side routes
     location / {
       try_files $uri $uri/ /index.html;
     }
   }
 }
+
 ```
 
 ## Build & run locally
