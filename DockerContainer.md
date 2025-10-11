@@ -77,6 +77,10 @@ docker buildx build -f DockerContainer/Dockerfile \
 docker ps
 curl -I http://localhost   # expect HTTP/1.1 200 OK
 ```
+- [X] Docker Hub tag page (e.g., `sahil0708/static-site:demo-v6`)
+<img width="1707" height="960" alt="image" src="https://github.com/user-attachments/assets/6b242847-235d-4ca7-aa87-c1dd002f3a8b" />
+
+
 
 ## Troubleshooting
 - **/signin (or other deep routes) 404:** ensure `nginx.conf` is copied and includes `try_files $uri $uri/ /index.html;`
